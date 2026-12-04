@@ -16,43 +16,19 @@
 | 380 | Pest Control | This track unlocks during Pest Control. | 18 April 2006 |
 | 530 | Guthix's Hunter | This track unlocks during Fist of Guthix. | 9 April 2008 |
 | 565 | Stealing Creation | This track unlocks during Stealing Creation. | 11 November 2008 |
-| 632 | A Familiar Feeling | This track unlocks during the Familiarisation event. | 16 February 2010 |
 | 635 | Freshwater | This track unlocks during a Fish Flingers competition. | 23 March 2010 |
 | 636 | Saltwater | This track unlocks during a Fish Flingers competition. | 23 March 2010 |
 | 637 | Stillwater | This track unlocks during a Fish Flingers competition. | 23 March 2010 |
 | 694 | Castle Warz | This track unlocks during Castle Wars, fighting for Zamorak. | 27 May 2010 |
+| 723 | Unavoidable Conflict | This track unlocks during a Conquest battle. | 25 August 2010 |
 
 ## Music tracks that are not released yet for me.
 
 | Id | Title | Unlock hint | Release |
 | -- | ----- | ----------- | ------- |
-| 701 | All for the Pest | This track unlocks during A Void Dance. | 10 August 2010 |
-| 702 | Chain Reaction | This track unlocks during A Void Dance. | 10 August 2010 |
-| 703 | Out of Control | This track unlocks during A Void Dance. | 10 August 2010 |
-| 704 | Void Knights' Theme | This track unlocks during Quiet Before the Swarm. | 10 August 2010 |
-| 705 | Yk'Lagor the Thunderous | This track unlocks during Dungeoneering. | 19 August 2010 |
-| 722 | Right of Conquest | This track unlocks in the Conquest lobby. | 25 August 2010 |
-| 723 | Unavoidable Conflict | This track unlocks during a Conquest battle. | 25 August 2010 |
-| 725 | Give it Your Pest Shot | This track unlocks during The Void Stares Back. | 6 October 2010 |
-| 726 | In Security | This track unlocks during The Void Stares Back. | 6 October 2010 |
-| 727 | Mystery Revealed | This track unlocks during The Void Stares Back. | 6 October 2010 |
-| 728 | Precarious Void | This track unlocks during The Void Stares Back. | 6 October 2010 |
-| 729 | The Void Stares Back | This track unlocks during The Void Stares Back. | 6 October 2010 |
-| 730 | Who Are We to Judge? | This track unlocks during The Void Stares Back. | 6 October 2010 |
 | 733 | Blink | This track unlocks during Dungeoneering. | 2 November 2010 |
-| 734 | Dreadnaut | This track unlocks during Dungeoneering. | 2 November 2010 |
 | 735 | Hope Devourer | This track unlocks during Dungeoneering. | 2 November 2010 |
 | 736 | Kal'Ger the Warmonger | This track unlocks during Dungeoneering. | 2 November 2010 |
-| 737 | Torqueo I | This track unlocks during Dungeoneering. | 2 November 2010 |
-| 738 | Torqueo II | This track unlocks during Dungeoneering. | 2 November 2010 |
-| 739 | Torqueo III | This track unlocks during Dungeoneering. | 2 November 2010 |
-| 740 | Torqueo IV | This track unlocks during Dungeoneering. | 2 November 2010 |
-| 741 | Torqueo V | This track unlocks during Dungeoneering. | 2 November 2010 |
-| 742 | Torqueo VI | This track unlocks during Dungeoneering. | 2 November 2010 |
-| 743 | Torqueo VII | This track unlocks during Dungeoneering. | 2 November 2010 |
-| 744 | Torqueo VIII | This track unlocks during Dungeoneering. | 2 November 2010 |
-| 745 | Torqueo IX | This track unlocks during Dungeoneering. | 2 November 2010 |
-| 746 | Torqueo X | This track unlocks during Dungeoneering. | 2 November 2010 |
 | 747 | Warped Gulega | This track unlocks during Dungeoneering. | 2 November 2010 |
 | 748 | World-gorger Shukarhazh | This track unlocks during Dungeoneering. | 2 November 2010 |
 | 750 | Monkey See, Monkey Do | This track unlocks during Do Evil. | 1 December 2010 |

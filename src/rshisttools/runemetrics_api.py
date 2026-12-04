@@ -4,11 +4,16 @@ This module fetches the current profile overview from RuneMetrics, converts the
 returned skill values into the project's :class:`Skill` enum, and can also
 reduce the result to a specific historical date using the repository's level
 cap rules.
+
+This library is deprecated!!! Use "hiscore.py instead"
 """
+import json
 import time
 import requests
 import datetime
+from warnings import deprecated
 
+from rshisttools.paths import ROOT
 from rshisttools.skills import Skill
 from rshisttools.dates import max_level
 from rshisttools.constants import PLAYERNAME
@@ -91,15 +96,21 @@ class LevelOverview:
         ) // 4
 
 
+@deprecated("Use hiscore.py library instead")
 def get_ingame_overview(date: datetime.date = datetime.date.today()) -> LevelOverview:
     """Get level overview reduced to fit the maximum levels of a given date"""
     return reduce_overview_to_date(get_official_overview(), date)
 
 
+@deprecated("Use hiscore.py library instead")
 def get_official_overview() -> LevelOverview:
     """Fetch official level overview of my account using the RuneMetrics API."""
     time.sleep(0.5)  # Limit the rate of the API call
     with requests.get(RUNEMETRICS_API_LINK) as source:
+        print(source)
+        import sys
+        sys.exit()
+
         source_as_json = source.json()
 
     total_xp = int(source_as_json['totalxp'])
@@ -121,6 +132,7 @@ def get_official_overview() -> LevelOverview:
     return overview
 
 
+@deprecated("Use hiscore.py library instead")
 def reduce_overview_to_date(overview: LevelOverview, date: datetime.date) -> LevelOverview:
     """Reduce the overview so it fits the given historical date.
 
@@ -134,6 +146,22 @@ def reduce_overview_to_date(overview: LevelOverview, date: datetime.date) -> Lev
             levels[skill] = level
             xp[skill] = overview.xp[skill]
     return LevelOverview(levels, xp)
+
+
+@deprecated("Use hiscore.py library instead")
+def get_overview_from_manual_file() -> LevelOverview:
+    """Get a level overview from the file '.manual-skill-stats'"""
+    if not (file := ROOT.joinpath('.manual-skill-stats.json')).exists():
+        raise FileNotFoundError('Manual skill file does not exist in ROOT')
+    with open(file, 'r') as filewrapper:
+        content = json.load(filewrapper)
+
+    levels = {}
+    xp = {}
+    for skillstring, level in content.values():
+        levels[Skill(skillstring)] = level
+        xp[Skill(skillstring)] = None
+    return LevelOverview(levels, xp)    
 
 
 if __name__ == '__main__':

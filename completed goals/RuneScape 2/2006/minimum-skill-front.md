@@ -2,10 +2,10 @@
 
 |     |     |     |
 | --- | --- | --- |
-| ![attack-icon](https://runescape.wiki/images/Attack-icon.png?93d2b) 60 | ![Constitution-icon](https://runescape.wiki/images/Constitution-icon.png?bbf9a) 42 | ![Mining-icon](https://runescape.wiki/images/Mining-icon.png?8cefb) 50 |
-| ![Strength-icon](https://runescape.wiki/images/Strength-icon.png?4b0ac) 50 | ![Agility-icon](https://runescape.wiki/images/Agility-icon.png?9a56e) 81 | ![Smithing-icon](https://runescape.wiki/images/Smithing-icon.png?caf94) 65 |
-| ![Defence-icon](https://runescape.wiki/images/Defence-icon.png?8d986) 50 | ![Herblore-icon](https://runescape.wiki/images/Herblore-icon.png?43135) 81 | ![Fishing-icon](https://runescape.wiki/images/Fishing-icon.png?bcc7c) 81 |
-| ![Ranged-icon](https://runescape.wiki/images/Ranged-icon.png?310aa) 1 | ![Thieving-icon](https://runescape.wiki/images/Thieving-icon.png?1fcf2) 91 | ![Cooking-icon](https://runescape.wiki/images/Cooking-icon.png?00812) 95 |
+| ![attack-icon](https://runescape.wiki/images/Attack-icon.png?93d2b) 70 | ![Constitution-icon](https://runescape.wiki/images/Constitution-icon.png?bbf9a) 42 | ![Mining-icon](https://runescape.wiki/images/Mining-icon.png?8cefb) 60 |
+| ![Strength-icon](https://runescape.wiki/images/Strength-icon.png?4b0ac) 50 | ![Agility-icon](https://runescape.wiki/images/Agility-icon.png?9a56e) 92 | ![Smithing-icon](https://runescape.wiki/images/Smithing-icon.png?caf94) 65 |
+| ![Defence-icon](https://runescape.wiki/images/Defence-icon.png?8d986) 70 | ![Herblore-icon](https://runescape.wiki/images/Herblore-icon.png?43135) 81 | ![Fishing-icon](https://runescape.wiki/images/Fishing-icon.png?bcc7c) 81 |
+| ![Ranged-icon](https://runescape.wiki/images/Ranged-icon.png?310aa) 70 | ![Thieving-icon](https://runescape.wiki/images/Thieving-icon.png?1fcf2) 91 | ![Cooking-icon](https://runescape.wiki/images/Cooking-icon.png?00812) 95 |
 | ![Prayer-icon](https://runescape.wiki/images/Prayer-icon.png?933f9) 52 | ![Crafting-icon](https://runescape.wiki/images/Crafting-icon.png?f224a) 90 | ![Firemaking-icon](https://runescape.wiki/images/Firemaking-icon.png?31d80) 80 |
 | ![Magic-icon](https://runescape.wiki/images/Magic-icon.png?60d6d) 96 | ![Fletching-icon](https://runescape.wiki/images/Fletching-icon.png?00a4d) 85 | ![Woodcutting-icon](https://runescape.wiki/images/Woodcutting-icon.png?e8049) 80 |
 | ![Runecrafting-icon](https://runescape.wiki/images/Runecrafting-icon.png?efa59) 75 | ![Slayer-icon](https://runescape.wiki/images/Slayer-icon.png?ecab5) 90 | ![Farming-icon](https://runescape.wiki/images/Farming-icon.png?a1230) 85 |
@@ -15,10 +15,10 @@
 
 ### Column 1
 
-- ![attack-icon](https://runescape.wiki/images/Attack-icon.png?93d2b) 60 - *Dragon equipment*
+- ![attack-icon](https://runescape.wiki/images/Attack-icon.png?93d2b) 70 - *Dharok's, Verac's, Guthian's, Torag's equipment*
 - ![Strength-icon](https://runescape.wiki/images/Strength-icon.png?4b0ac) 50 - *Legends' quest*
-- ![Defence-icon](https://runescape.wiki/images/Defence-icon.png?8d986) 50 - *Requirement for rune armour*
-- ![Ranged-icon](https://runescape.wiki/images/Ranged-icon.png?310aa) 1 - *All players starts with level 1 Ranged.*
+- ![Defence-icon](https://runescape.wiki/images/Defence-icon.png?8d986) 70 - *Torag's equipment*
+- ![Ranged-icon](https://runescape.wiki/images/Ranged-icon.png?310aa) 70 - *Crystal bow*
 - ![Prayer-icon](https://runescape.wiki/images/Prayer-icon.png?933f9) 52 - *Smite*
 - ![Magic-icon](https://runescape.wiki/images/Magic-icon.png?60d6d) 96 - *Ice barrage*
 - ![Runecrafting-icon](https://runescape.wiki/images/Runecrafting-icon.png?efa59) 75 - *Use a huge runecrafting pouch*
@@ -27,7 +27,7 @@
 ### Column 2
 
 - ![Constitution-icon](https://runescape.wiki/images/Constitution-icon.png?bbf9a) 42 - *Void knight equipment*
-- ![Agility-icon](https://runescape.wiki/images/Agility-icon.png?9a56e) 81 - *Jump the chams in Fremmenik slayer dungeon*
+- ![Agility-icon](https://runescape.wiki/images/Agility-icon.png?9a56e) 92 - *Use the Low wall shortcut at Port Phasmatys*
 - ![Herblore-icon](https://runescape.wiki/images/Herblore-icon.png?43135) 81 - *Saradomin Brew*
 - ![Thieving-icon](https://runescape.wiki/images/Thieving-icon.png?1fcf2) 91 - *Open the Engraved sarcophagus*
 - ![Crafting-icon](https://runescape.wiki/images/Crafting-icon.png?f224a) 90 - *Onyx amulet*
@@ -37,7 +37,7 @@
 
 ### Column 3
 
-- ![Mining-icon](https://runescape.wiki/images/Mining-icon.png?8cefb) 50 - *Requirement for mining rune ore*
+- ![Mining-icon](https://runescape.wiki/images/Mining-icon.png?8cefb) 60 - *Entering the mining guild*
 - ![Smithing-icon](https://runescape.wiki/images/Smithing-icon.png?caf94) 65 - *Devious Minds quest requirements*
 - ![Fishing-icon](https://runescape.wiki/images/Fishing-icon.png?bcc7c) 81 - *Catch Manta ray*
 - ![Cooking-icon](https://runescape.wiki/images/Cooking-icon.png?00812) 95 - *Cook summer pies*
@@ -46,4 +46,4 @@
 - ![Farming-icon](https://runescape.wiki/images/Farming-icon.png?a1230) 85 - *Plant and harvest Torstols*
 
 
-*Last updated: 03 August 2026 - 11:03:36*
+*Last updated: 04 December 2026 - 12:28:15*

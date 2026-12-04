@@ -6,7 +6,7 @@ I need to get all pets from [Soul Wars](../partially%20completed/RuneScape%202/2
 I need to get a phoenix [In pyre needs](../partially%20completed/RuneScape%202/2009/2009.01.06%20-%20Update%20In%20Pyre%20Need.md)
 
 
-Currently growning: *Tooth creature*
+Currently growning: *Monkeys*
 
 Missing pets:
 
@@ -20,18 +20,6 @@ Missing pets:
   - Baby kurask
   - Abyssal minion
   - TzRek-Jad
-
-- Monkeys (95 Summoning)
-  - ?Orange monkey
-  - ?Beige monkey
-  - ?Grey and beige monkey
-  - ?Tan and beige monkey
-  - ?Brown and beige monkey
-  - ?Black and brown monkey
-  - ?Grey and white monkey
-  - ?Blue and grey monkey
-  - ?Black and white monkey
-  - ?Blue and white monkey
 
 - Dragons (99 Summoning)
   - ?Green dragon

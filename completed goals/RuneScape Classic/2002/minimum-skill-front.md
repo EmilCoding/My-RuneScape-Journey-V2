@@ -2,7 +2,7 @@
 
 |     |     |     |
 | --- | --- | --- |
-| ![attack-icon](https://runescape.wiki/images/Attack-icon.png?93d2b) 60 | ![Constitution-icon](https://runescape.wiki/images/Constitution-icon.png?bbf9a) 10 | ![Mining-icon](https://runescape.wiki/images/Mining-icon.png?8cefb) 50 |
+| ![attack-icon](https://runescape.wiki/images/Attack-icon.png?93d2b) 60 | ![Constitution-icon](https://runescape.wiki/images/Constitution-icon.png?bbf9a) 10 | ![Mining-icon](https://runescape.wiki/images/Mining-icon.png?8cefb) 60 |
 | ![Strength-icon](https://runescape.wiki/images/Strength-icon.png?4b0ac) 1 | ![Agility-icon](https://runescape.wiki/images/Agility-icon.png?9a56e) 67 | ![Smithing-icon](https://runescape.wiki/images/Smithing-icon.png?caf94) 50 |
 | ![Defence-icon](https://runescape.wiki/images/Defence-icon.png?8d986) 50 | ![Herblore-icon](https://runescape.wiki/images/Herblore-icon.png?43135) 78 | ![Fishing-icon](https://runescape.wiki/images/Fishing-icon.png?bcc7c) 76 |
 | ![Ranged-icon](https://runescape.wiki/images/Ranged-icon.png?310aa) 1 | ![Thieving-icon](https://runescape.wiki/images/Thieving-icon.png?1fcf2) 82 | ![Cooking-icon](https://runescape.wiki/images/Cooking-icon.png?00812) 80 |
@@ -31,7 +31,7 @@
 
 ### Column 3
 
-- ![Mining-icon](https://runescape.wiki/images/Mining-icon.png?8cefb) 50 - *Requirement for mining rune ore*
+- ![Mining-icon](https://runescape.wiki/images/Mining-icon.png?8cefb) 60 - *Entering the mining guild*
 - ![Smithing-icon](https://runescape.wiki/images/Smithing-icon.png?caf94) 50 - *Requirement for smithing rune ore*
 - ![Fishing-icon](https://runescape.wiki/images/Fishing-icon.png?bcc7c) 76 - *Shark*
 - ![Cooking-icon](https://runescape.wiki/images/Cooking-icon.png?00812) 80 - *Shark*
@@ -39,4 +39,4 @@
 - ![Woodcutting-icon](https://runescape.wiki/images/Woodcutting-icon.png?e8049) 80 - *Magic tree*
 
 
-*Last updated: 03 August 2026 - 11:03:36*
+*Last updated: 04 December 2026 - 12:28:15*

@@ -5,6 +5,8 @@
 | ![Smithing-icon](https://runescape.wiki/images/Smithing-icon.png?caf94) | Smithing | 99 | End of 2024 | Runescape class | - |
 | ![Magic-icon](https://runescape.wiki/images/Magic-icon.png?60d6d) | Magic | 99 | 17. December 2025 | Runescape 2 | Pre-split |
 | ![Construction-icon](https://runescape.wiki/images/Construction-icon.png?d6534) | Construction | 99 | 13. March 2026 | Runescape 2 | Pre-split |
+| ![Dungeoneering-icon](https://runescape.wiki/images/Dungeoneering-icon.png?ed8da) | Dungeoneering | 99 | 4. December 2026 | Pre-split |
+
 
 <!-- 
 Icons to fetch
@@ -31,7 +33,6 @@ Icons to fetch
 - ![Farming-icon](https://runescape.wiki/images/Farming-icon.png?a1230)
 - ![Hunter-icon](https://runescape.wiki/images/Hunter-icon.png?53188)
 - ![Summoning-icon](https://runescape.wiki/images/Summoning-icon.png?4e07d)
-- ![Dungeoneering-icon](https://runescape.wiki/images/Dungeoneering-icon.png?ed8da)
 - ![Divination-icon](https://runescape.wiki/images/Divination-icon.png?c19b9)
 - ![Invention-icon](https://runescape.wiki/images/Invention-icon.png?ce4a7)
 - ![Invention-icon](https://runescape.wiki/images/Invention-icon.png?ce4a7)

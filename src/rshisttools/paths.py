@@ -102,6 +102,8 @@ COMPLETED_FOLDERS = {
     2006: COMPLETED_GOALS.joinpath('RuneScape 2', '2006'),
     2007: COMPLETED_GOALS.joinpath('RuneScape 2', '2007'),
     2008: COMPLETED_GOALS.joinpath('RuneScape 2', '2008'),
+    2009: COMPLETED_GOALS.joinpath('RuneScape 2', '2009'),
+    2010: COMPLETED_GOALS.joinpath('RuneScape 2', '2010'),
 }
 """Dictonary that maps a year to its given update folder."""
 

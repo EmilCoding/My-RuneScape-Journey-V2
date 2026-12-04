@@ -2,3 +2,13 @@
 max-line-length = 100
 ignore = E501, W503
 count = True
+exclude = 
+  .git,
+  .venv,
+  __pycache__,
+  docs/source/conf.py,
+  old,
+  build,
+  dist,
+  docs,
+  

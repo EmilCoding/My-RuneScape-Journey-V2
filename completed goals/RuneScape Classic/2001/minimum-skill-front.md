@@ -2,7 +2,7 @@
 
 |     |     |     |
 | --- | --- | --- |
-| ![attack-icon](https://runescape.wiki/images/Attack-icon.png?93d2b) 50 | ![Constitution-icon](https://runescape.wiki/images/Constitution-icon.png?bbf9a) 10 | ![Mining-icon](https://runescape.wiki/images/Mining-icon.png?8cefb) 50 |
+| ![attack-icon](https://runescape.wiki/images/Attack-icon.png?93d2b) 50 | ![Constitution-icon](https://runescape.wiki/images/Constitution-icon.png?bbf9a) 10 | ![Mining-icon](https://runescape.wiki/images/Mining-icon.png?8cefb) 60 |
 | ![Strength-icon](https://runescape.wiki/images/Strength-icon.png?4b0ac) 1 |  | ![Smithing-icon](https://runescape.wiki/images/Smithing-icon.png?caf94) 50 |
 | ![Defence-icon](https://runescape.wiki/images/Defence-icon.png?8d986) 50 |  | ![Fishing-icon](https://runescape.wiki/images/Fishing-icon.png?bcc7c) 50 |
 | ![Ranged-icon](https://runescape.wiki/images/Ranged-icon.png?310aa) 1 |  | ![Cooking-icon](https://runescape.wiki/images/Cooking-icon.png?00812) 55 |
@@ -27,7 +27,7 @@
 
 ### Column 3
 
-- ![Mining-icon](https://runescape.wiki/images/Mining-icon.png?8cefb) 50 - *Requirement for mining rune ore*
+- ![Mining-icon](https://runescape.wiki/images/Mining-icon.png?8cefb) 60 - *Entering the mining guild*
 - ![Smithing-icon](https://runescape.wiki/images/Smithing-icon.png?caf94) 50 - *Requirement for smithing rune ore*
 - ![Fishing-icon](https://runescape.wiki/images/Fishing-icon.png?bcc7c) 50 - *Fish swordfish*
 - ![Cooking-icon](https://runescape.wiki/images/Cooking-icon.png?00812) 55 - *Cook anchovies pizza*
@@ -35,4 +35,4 @@
 - ![Woodcutting-icon](https://runescape.wiki/images/Woodcutting-icon.png?e8049) 1 - *All players starts with level 1 Woodcutting.*
 
 
-*Last updated: 03 August 2026 - 11:03:36*
+*Last updated: 04 December 2026 - 12:28:15*

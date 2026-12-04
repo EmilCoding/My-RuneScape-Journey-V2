@@ -9,12 +9,12 @@
 | ![Constitution-icon](https://runescape.wiki/images/Constitution-icon.png?bbf9a) | Morty | 13. March 2026 - 24. March 2026 |
 | ![Fletching-icon](https://runescape.wiki/images/Fletching-icon.png?00a4d) | Flo | 10. October 2026 |
 | ![Dungeoneering-icon](https://runescape.wiki/images/Dungeoneering-icon.png?ed8da) | Gordie | 30. October 2026 |
+| ![attack-icon](https://runescape.wiki/images/Attack-icon.png?93d2b) | Sifu | 13. November 2026 |
 
  
 <!-- 
 Icons to fetch
 -------------
-- ![attack-icon](https://runescape.wiki/images/Attack-icon.png?93d2b)
 - ![Strength-icon](https://runescape.wiki/images/Strength-icon.png?4b0ac)
 - ![Defence-icon](https://runescape.wiki/images/Defence-icon.png?8d986)
 - ![Ranged-icon](https://runescape.wiki/images/Ranged-icon.png?310aa)

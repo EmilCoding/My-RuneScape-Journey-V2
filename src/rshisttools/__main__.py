@@ -14,7 +14,7 @@ from rshisttools.skills import Skill, SKILL_ICONS
 from rshisttools.update_files import make_missing_update_files
 from rshisttools.webscraping import scrape_and_save_updates_to_table
 from rshisttools.skillfront import MinimumStates, skill_front_history
-from rshisttools.runemetrics_api import LevelOverview, get_ingame_overview
+from rshisttools.hiscores import LevelOverview, get_ingame_overview
 from rshisttools.walk import UpdateInfo, DateRange, get_current_update, get_current_update_window, get_updates_from_folder
 
 
@@ -68,7 +68,12 @@ def update_goals_folders() -> None:
 def update_graphs(ctx) -> None:
     ctx.invoke(plot_updates_histogram, save=True, no_show=True)
     ctx.invoke(plot_total_level_evolution, save=True, no_show=True)
-    ctx.invoke(plot_skill_distribution, save=True, no_show=True)
+    import colorama
+    print(
+        colorama.Fore.RED + "Cannot make skill distribution right now" + colorama.Fore.RESET
+
+    )
+    # ctx.invoke(plot_skill_distribution, save=True, no_show=True)
 
 
 @main.command

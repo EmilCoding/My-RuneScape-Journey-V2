@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 import rshisttools.dates as dates
 
 from typing import Counter
-from rshisttools.runemetrics_api import get_ingame_overview
+from rshisttools.hiscores import get_ingame_overview
 from rshisttools.walk import get_updates, current_ingame_date
 from rshisttools.dates import max_level
 from rshisttools.skillfront import skill_front_history, total_level
@@ -101,8 +101,7 @@ def total_level_evolution():
     ax.set_ylabel('Total level')
 
     # Add a plot in the left corner of the plot
-    left, bottom, width, height = [0.65, 0.2, 0.2, 0.2]
-    ax2 = fig.add_axes([left, bottom, width, height])
+    ax2 = fig.add_axes([0.65, 0.2, 0.2, 0.2])
     ax2.plot(dates_array, minimum_total_level / maximum_total_level)
     ax2.set_title('Percentage of total level', fontsize=10)
     ax2.tick_params('x', rotation=45, labelsize=8)
@@ -139,7 +138,7 @@ def skill_distribution():
 
 
 if __name__ == '__main__':
-    # fig1 = updates_histogram()
-    # fig2 = total_level_evolution()
-    fig3 = skill_distribution()
+    fig1 = updates_histogram()
+    fig2 = total_level_evolution()
+    # fig3 = skill_distribution()
     plt.show()

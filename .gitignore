@@ -10,6 +10,7 @@ treasure-hunter.md
 *.so
 
 # Distribution / packaging
+.manual-skill-stats.json
 .Python
 build/
 develop-eggs/
