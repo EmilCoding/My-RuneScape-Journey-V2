@@ -49,4 +49,4 @@
 - ![Summoning-icon](https://runescape.wiki/images/Summoning-icon.png?4e07d) 99 - *Having a dragon as a pet*
 
 
-*Last updated: 04 December 2026 - 13:25:13*
+*Last updated: 09 December 2026 - 08:26:49*

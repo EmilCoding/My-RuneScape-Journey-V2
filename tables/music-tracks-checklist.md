@@ -26,13 +26,8 @@
 
 | Id | Title | Unlock hint | Release |
 | -- | ----- | ----------- | ------- |
-| 733 | Blink | This track unlocks during Dungeoneering. | 2 November 2010 |
-| 735 | Hope Devourer | This track unlocks during Dungeoneering. | 2 November 2010 |
 | 736 | Kal'Ger the Warmonger | This track unlocks during Dungeoneering. | 2 November 2010 |
-| 747 | Warped Gulega | This track unlocks during Dungeoneering. | 2 November 2010 |
 | 748 | World-gorger Shukarhazh | This track unlocks during Dungeoneering. | 2 November 2010 |
-| 750 | Monkey See, Monkey Do | This track unlocks during Do Evil. | 1 December 2010 |
-| 751 | Simian Scuffle | This track unlocks during Do Evil. | 1 December 2010 |
 
 ### 2011
 

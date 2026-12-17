@@ -161,7 +161,7 @@ def get_overview_from_manual_file() -> LevelOverview:
     for skillstring, level in content.values():
         levels[Skill(skillstring)] = level
         xp[Skill(skillstring)] = None
-    return LevelOverview(levels, xp)    
+    return LevelOverview(levels, xp)
 
 
 if __name__ == '__main__':
